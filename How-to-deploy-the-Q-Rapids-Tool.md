@@ -1,4 +1,6 @@
-To deploy te Q-Rapids Tool, you need to follow the next steps.
+To deploy te Q-Rapids Tool, you need to follow the next steps. 
+
+**Note.** The tool architecture information is available in [this link](https://github.com/q-rapids/q-rapids/wiki/Q-Rapids-Tool-Architecture).
 
 ### Step 1: Deploy qrapids-connect
 
