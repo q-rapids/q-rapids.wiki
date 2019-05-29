@@ -1,6 +1,9 @@
+# Q-Rapids Tool Components
+
+
 ![](images/architecture/q-rapids_tool.png)
 
-In order to install the Q-Rapids Tool, you need to perform the following steps.
+# Q-Rapids Tool Instalation Steps
 
 ### Step 1: Deploy qrapids-connect
 
