@@ -1,4 +1,4 @@
-<img src="images/architecture/q-rapids_tool.png" width="250">
+<img src="images/architecture/q-rapids_tool.png" width="500">
 
 In order to install the Q-Rapids Tool, you need to perform the following steps.
 
