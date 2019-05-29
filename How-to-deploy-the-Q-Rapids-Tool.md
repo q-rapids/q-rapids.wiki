@@ -1,9 +1,4 @@
-# Q-Rapids Tool Components
-
-
-![](images/architecture/q-rapids_tool.png)
-
-# Q-Rapids Tool Instalation Steps
+To deploy te Q-Rapids Tool, you need to follow the next steps.
 
 ### Step 1: Deploy qrapids-connect
 
