@@ -12,26 +12,29 @@ One of the outcomes of the project is the Q-Rapids Tool, in this Wiki you can fi
   <tr>
     <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/team_user_icon.png"></th>
     <td>
-       <h2>End-Users</h2>Users that interact with the tool using the Strategic Dashboard <br>
-        [User Guidelines](https://github.com/q-rapids/q-rapids/wiki/User-Guidelines)
+       <h2>End-Users</h2>Users that interact with the tool using the Strategic Dashboard. Information available at <a href="https://github.com/q-rapids/q-rapids/wiki/User-Guidelines">User Guidelines</a><br><br>
+You can communicate with the other end-users in the <a href="https://github.com/orgs/q-rapids/teams/q-rapids-users">Q-Rapids Users Team</a> or adding new isses in <a href="https://github.com/q-rapids/q-rapids/issues">this repository</a> or in the <a href="https://github.com/q-rapids/qrapids-dashboard/issues">qrapids-dahsboard repository</a>
     </td>
   </tr>
   <tr>
     <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/team_configuration.png"></th> 
-    <td>System Admin</td> 
+    <td><h2>System Admin</h2>
+Responsible of the deployment and configuration of the tool. Information available at <a href="https://github.com/q-rapids/q-rapids/wiki/System-Administrator-Guidelines">System Administrator Guidelines</a><br><br>
+You can communicate with the other system administrators in the <a href="https://github.com/orgs/q-rapids/teams/q-rapids-development">Q-Rapids Development Team</a> or adding new isses in <a href="https://github.com/q-rapids/q-rapids/issues">this repository</a> or in the correponding repository <a href="https://github.com/q-rapids/qrapids-dashboard/issues">qrapids-dahsboard repository</a>, <a href="https://github.com/q-rapids/qrapids-connect/issues">qr-connect repository</a>, <a href="https://github.com/q-rapids/qrapids-eval/issues">qr-eval repository</a>, or <a href="https://github.com/q-rapids/qrapids-alert/issues">qr-alert repository</a>
+</td> 
   </tr>
   <tr>
     <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/quality_modellers_icon.png"></th>
-    <td>Quality Modeller</td>
+    <td><h2>Quality Modeller</h2>
+responsible of configuring the aggregation of the data in different levels (metrics, factors, and strategic indicators)
+
+</td>
   </tr>
   <tr>
     <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/team_developers_icon.png"></th>
-    <td>Developers</td>
+    <td><h2>Developers<h2>
+
+users interested on contributing with code to the tool
+</td>
   </tr>
 </table>
-
-
-* End-Users: 
-* System Administrator: responsible of the deployment and configuration of the tool 
-* Quality Modellers: responsible of configuring the aggregation of the data in different levels (metrics, factors, and strategic indicators)
-* Developers: users interested on contributing with code to the tool
