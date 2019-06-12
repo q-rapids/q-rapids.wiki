@@ -1,1 +1,2 @@
-Note: links to the information in the corresponding repositories
+You can find information for deploying and configuring the Q-Rapids Tool in the following links:
+* [[How to deploy the Q Rapids Tool]]
