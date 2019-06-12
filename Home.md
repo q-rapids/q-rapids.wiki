@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/q-rapids/q-rapids/wiki/images/logos/qrapids_logo_color_200x200.png">
+<img src="https://github.com/q-rapids/q-rapids/wiki/images/logos/qrapids_logo_color_150x150.png">
 </p>
 
 <h1 align="center">Quality-aware rapid software development</h1>
@@ -33,8 +33,11 @@ You can communicate with the other quality modellers in the <a href="https://git
   <tr>
     <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/team_developers_icon.png"></th>
     <td><h2>Developers</h2>
-Users interested on contributing with code to the tool. Information available at <a href="https://github.com/q-rapids/q-rapids/wiki/Development-Guidelines">Development-Guidelines</a><br><br>
+Users interested on contributing with code to the tool. Information available at <a href="https://github.com/q-rapids/q-rapids/wiki/Development-Guidelines">Development Guidelines</a><br><br>
 You can communicate with the other developers in the <a href="https://github.com/orgs/q-rapids/teams/q-rapids-development">Q-Rapids Developers Team</a> or in the dedicated team for the connectors <a href="https://github.com/orgs/q-rapids/teams/q-rapids-connectors">Q-Rapids Connectors Team</a>. You can also add new isses in <a href="https://github.com/q-rapids/q-rapids/issues">this repository</a> or in the correponding repository.
 </td>
   </tr>
 </table>
+
+
+Remember that you have guidelines for general contribution in the  [CONTRIBUTING.md file](https://github.com/q-rapids/q-rapids/blob/master/CONTRIBUTING.md)
