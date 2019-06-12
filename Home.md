@@ -1,4 +1,6 @@
-<img src="https://github.com/q-rapids/q-rapids/wiki/images/logos/qrapids_logo_color_200x200.png" align="middle">
+<p style="text-align:center;">
+<img src="https://github.com/q-rapids/q-rapids/wiki/images/logos/qrapids_logo_color_200x200.png">
+</p>
 
 <h1 align="center">Quality-aware rapid software development</h1>
 
