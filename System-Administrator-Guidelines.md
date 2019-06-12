@@ -1,2 +1,8 @@
-You can find information for deploying and configuring the Q-Rapids Tool in the following links:
-* [[How to deploy the Q Rapids Tool]]
+## Deploying Q-Rapids Tool
+* [[How to deploy the Q-Rapids Tool]]
+
+## Configuring Q-Rapids Tool
+* [How to configure Categories](https://github.com/q-rapids/qrapids-dashboard/wiki/How-to-configure-Categories) in the Strategic Dashboard
+* [How to manage users]() in the Strategic Dashboard
+* [How to create a new connector]() in the qr-connect
+* [How to configure an existing connector]() in the qr-connect
