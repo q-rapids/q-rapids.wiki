@@ -1,6 +1,6 @@
 ## Deploying Q-Rapids Tool
 * [[How to deploy the Q-Rapids Tool]]
-* [Q-Rapids Tool Architecture]]
+* [[Q-Rapids Tool Architecture]]
 * List of software compenents in [README.md file](https://github.com/q-rapids/q-rapids/blob/master/CONTRIBUTING.md)
 
 ## Contributing
