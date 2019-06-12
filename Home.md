@@ -26,8 +26,8 @@ You can communicate with the other system administrators in the <a href="https:/
   <tr>
     <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/quality_modellers_icon.png"></th>
     <td><h2>Quality Modeller</h2>
-responsible of configuring the aggregation of the data in different levels (metrics, factors, and strategic indicators)
-
+Responsible of configuring the aggregation of the data in different levels (metrics, factors, and strategic indicators).  Information available at <a href="https://github.com/q-rapids/q-rapids/wiki/Quality-Modeller-Guidelines">Quality Modeller Guidelines</a><br><br>
+You can communicate with the other system administrators in the <a href="https://github.com/orgs/q-rapids/teams/q-rapids-knowledge">Q-Rapids KnowledgeTeam</a> or adding new isses in <a href="https://github.com/q-rapids/q-rapids/issues">this repository</a> or in the correponding repository <a href="https://github.com/q-rapids/qrapids-dashboard/issues">qrapids-dahsboard repository</a> for strategic indicators or <a href="https://github.com/q-rapids/qrapids-eval/issues">qr-eval repository</a> for metrics and factors.
 </td>
   </tr>
   <tr>
