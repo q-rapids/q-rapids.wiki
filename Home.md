@@ -1,4 +1,4 @@
-![](https://github.com/q-rapids/q-rapids/wiki/images/logos/qrapids_logo_color_200x200.png)
+<h1 align="center">![](https://github.com/q-rapids/q-rapids/wiki/images/logos/qrapids_logo_color_200x200.png)</h1>
 
 
 <p align="center">![](https://github.com/q-rapids/q-rapids/wiki/images/logos/qrapids_logo_color_200x200.png)</p>
