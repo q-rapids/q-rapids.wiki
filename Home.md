@@ -20,7 +20,7 @@ You can communicate with the other end-users in the <a href="https://github.com/
     <th><img src="https://github.com/q-rapids/q-rapids/wiki/images/users/team_configuration.png"></th> 
     <td><h2>System Admin</h2>
 Responsible of the deployment and configuration of the tool. Information available at <a href="https://github.com/q-rapids/q-rapids/wiki/System-Administrator-Guidelines">System Administrator Guidelines</a><br><br>
-You can communicate with the other system administrators in the <a href="https://github.com/orgs/q-rapids/teams/q-rapids-development">Q-Rapids Development Team</a> or adding new isses in <a href="https://github.com/q-rapids/q-rapids/issues">this repository</a> or in the correponding repository <a href="https://github.com/q-rapids/qrapids-dashboard/issues">qrapids-dahsboard repository</a>, <a href="https://github.com/q-rapids/qrapids-connect/issues">qr-connect repository</a>, <a href="https://github.com/q-rapids/qrapids-eval/issues">qr-eval repository</a>, or <a href="https://github.com/q-rapids/qrapids-alert/issues">qr-alert repository</a>
+You can communicate with the other system administrators in the <a href="https://github.com/orgs/q-rapids/teams/q-rapids-configuration">Q-Rapids Configuration Team</a> or adding new isses in <a href="https://github.com/q-rapids/q-rapids/issues">this repository</a> or in the correponding repository <a href="https://github.com/q-rapids/qrapids-dashboard/issues">qrapids-dahsboard repository</a>, <a href="https://github.com/q-rapids/qrapids-connect/issues">qr-connect repository</a>, <a href="https://github.com/q-rapids/qrapids-eval/issues">qr-eval repository</a>, or <a href="https://github.com/q-rapids/qrapids-alert/issues">qr-alert repository</a>
 </td> 
   </tr>
   <tr>
