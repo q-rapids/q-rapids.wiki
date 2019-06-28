@@ -41,3 +41,5 @@ You can communicate with the other developers in the <a href="https://github.com
 
 
 Remember that you have guidelines for general contribution in the  [CONTRIBUTING.md file](https://github.com/q-rapids/q-rapids/blob/master/CONTRIBUTING.md)
+
+If you don't have access to the teams for communication and you want to access, send a mail to llopez@essi.upc.edu (Q-Rapids Community Manager) to be added to the teams you are interested in.
