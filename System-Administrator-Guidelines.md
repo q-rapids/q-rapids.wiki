@@ -6,4 +6,4 @@
 * [How to configure Categories](https://github.com/q-rapids/qrapids-dashboard/wiki/How-to-configure-Categories) in the Strategic Dashboard
 * [How to manage users]() in the Strategic Dashboard
 * [How to create a new connector]() in the qr-connect
-* [How to configure an existing connector]() in the qr-connect
+* [How to configure an existing connector](https://github.com/q-rapids/qrapids-connect) in the qr-connect
