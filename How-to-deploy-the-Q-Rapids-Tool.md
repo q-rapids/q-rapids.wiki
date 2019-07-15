@@ -4,11 +4,11 @@ To deploy te Q-Rapids Tool, you need to follow the next steps.
 
 ## Step 1: Deploy qrapids-connect
 
-The instructions to deploy connectors are available on the [Wiki](https://github.com/q-rapids/qrapids-connect)
+The instructions to deploy connectors are available [here](https://github.com/q-rapids/qrapids-connect)
 
 ## Step 2: Deploy qrapids-eval
 
-The instructions to deploy the quality model (qrapids-eval) are available on the [Wiki](https://github.com/q-rapids/qrapids-eval)
+The instructions to deploy the quality model (qrapids-eval) are available [here](https://github.com/q-rapids/qrapids-eval)
 
 ## Step 3: Deploy qrapids-alert
 
