@@ -8,10 +8,10 @@ Following common approaches, we defined the Quality Model for the Q-Rapids tool 
 
 A detailed Quality Model (i.e., with definitions of all elements and formulas of the assessed metrics) is available [here](https://figshare.com/s/217851eed7ec1da7ab86).
 
-* [How to create a quality model folder structure providing storage for its elements](https://github.com/q-rapids/qrapids-eval#configuration):
-..* query parameters, e.g., snapshot date
-..* metric, e.g., complexity
-..* factor, e.g., code quality
-* [How to create a Strategic Indicator](https://github.com/q-rapids/qrapids-dashboard/wiki/How-to-manage-Strategic-Indicators)
+1. [How to create a quality model folder structure providing storage for its elements](https://github.com/q-rapids/qrapids-eval#configuration):
+* query parameters, e.g., snapshot date
+* metric, e.g., complexity
+* factor, e.g., code quality
+2. [How to create a Strategic Indicator](https://github.com/q-rapids/qrapids-dashboard/wiki/How-to-manage-Strategic-Indicators)
 
 If you are interested in how the Q-Rapids companies assess and improve software quality with this Quality Model tool support, you can see this [journal article](http://dx.doi.org/10.1109/ACCESS.2019.2917403)
