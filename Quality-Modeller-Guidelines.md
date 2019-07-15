@@ -7,7 +7,7 @@ Following common approaches, we defined the Quality Model for the Q-Rapids tool 
 * Data Source - Each of the different tools the companies use for extracting raw data, e.g., SonarQube, Jira, Jenkins, Gerrit.
 
 A detailed Quality Model (i.e., with definitions of all elements and formulas of the assessed metrics) is available [here](https://figshare.com/s/217851eed7ec1da7ab86). See also:
-* [How to define Metrics and Factors](https://github.com/q-rapids/qrapids-eval#configuration):
+* [How to define Metrics, Factors, and Indicators](https://github.com/q-rapids/qrapids-eval#configuration)
 * [How to create a Strategic Indicator](https://github.com/q-rapids/qrapids-dashboard/wiki/How-to-manage-Strategic-Indicators)
 
 If you are interested in how the Q-Rapids companies assess and improve software quality with this Quality Model tool support, you can see this [journal article](http://dx.doi.org/10.1109/ACCESS.2019.2917403)
