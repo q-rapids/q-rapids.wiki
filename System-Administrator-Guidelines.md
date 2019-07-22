@@ -1,5 +1,6 @@
 ## Deploying Q-Rapids Tool
-* [[How to deploy the Q-Rapids Tool]]
+* [[How to deploy the Q-Rapids Tool]] 
+* [How to use Q-Rapids Docker](https://github.com/q-rapids/qrapids-docker)
 
 ## Configuring Q-Rapids Tool
 * [How to configure Categories](https://github.com/q-rapids/qrapids-dashboard/wiki/How-to-configure-Categories) in the Strategic Dashboard
