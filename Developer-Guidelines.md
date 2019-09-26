@@ -4,4 +4,5 @@
 * List of software compenents in [README.md file](https://github.com/q-rapids/q-rapids/blob/master/CONTRIBUTING.md)
 
 ## Contributing
+* [Dashboard Development Guidelines](https://github.com/q-rapids/qrapids-dashboard/wiki/Development-Guidelines)
 * How to contribute guidelines in the [CONTRIBUTING.md file](https://github.com/q-rapids/q-rapids/blob/master/CONTRIBUTING.md)
