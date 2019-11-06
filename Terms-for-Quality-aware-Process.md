@@ -11,8 +11,7 @@
 | Product Owner | is responsible for determining and prioritizing user requirements, managing the product backlog. |
 | Project Portfolio | collection of projects that addresses the strategic objectives of the organization  | 
 | Quality | degree to which a set of inherent characteristics fulfils requirements| 
-| Quality Requirement | A quality requirement is a requirement which is not related to functional aspect of software. 
-Example/s: Improve the user interface of the software product. |
+| Quality Requirement | A quality requirement is a requirement which is not related to functional aspect of software. E.g., Improve the user interface of the software product. |
 | Rapid Software Development | evolutionary step from agile software development that focuses on organizational capability to develop, release, and learn from software in rapid parallel cycles, such as hours, days or very few weeks’ |
 | Release | describes an increment that is valuable to customers and evolves into complete software product |
 | Requirement | need or expectation that is stated, generally implied or obligatory |
@@ -20,6 +19,5 @@ Example/s: Improve the user interface of the software product. |
 | Sprint | short time frame, in which a set of software features is developed, leading to a working product that can be demonstrated to stakeholders. NOTE In some organizations, a sprint is known as an iteration. |
 | Task | Task is an individual work item which compose a requirement, are commonly assigned to individuals, and in many cases are formally represented in issue trackers and code repositories. |
 | Team backlog | typically called project or product backlog consists of all the user stories the team has identified for implementation !
-Source(s): [Leffingwell, D. 2011]
 | Tester | integral part of agile team responsible for writing acceptance test case while the code is written and testing it against the acceptance criteria |
 | User Story | simple narrative illustrating the user goals that a software function will satisfy |
