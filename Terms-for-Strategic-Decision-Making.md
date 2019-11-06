@@ -1,4 +1,4 @@
-[[SDM Ontology]] > **Strategic Decision-Making**
+[[SDM Ontology]] > **Strategic Decision-Making** package
 
 |Term | Description |  Example |
 | ---- | ----------- | ------- |
