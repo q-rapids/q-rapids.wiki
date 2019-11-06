@@ -15,5 +15,5 @@ As a generic guidelines for the repository contents:
 As a generic recommendation for managing code, the developers should use at least master and development branches 
 described in gitflow workflow (from www.attassian.com).
 
-![](https://github.com/q-rapids/q-rapids/wiki/images/architecture/gitflow.png)
+![](images/architecture/gitflow.png)
 
