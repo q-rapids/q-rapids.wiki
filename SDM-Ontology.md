@@ -3,6 +3,6 @@ The SDM ontology identifies the key terms through a glossary and their relations
 
 [](images/ontology/SDMontology_packages.png)
 
-* **Strategic Decision-Making**: including the concepts related to strategic indicators and to the process for supporting decision-makers to make strategic decisions.
-* **Quality Assessment**: including the concepts related to the assessment of the level of software quality during development and runtime.
-* **Quality Aware Rapid Software Development Process**: including the concepts related to the development process focusing on the software life cycle integrating quality and functional requirements.
+* **Strategic Decision-Making**: including the concepts related to strategic indicators and to the process for supporting decision-makers to make strategic decisions. See [[Terms for Strategic Decision Making]] for terms description.
+* **Quality Assessment**: including the concepts related to the assessment of the level of software quality during development and runtime. See [[Terms for Quality Assessment]] for terms description.
+* **Quality Aware Rapid Software Development Process**: including the concepts related to the development process focusing on the software life cycle integrating quality and functional requirements. See [[Terms for Quality aware Process]] for terms description.
