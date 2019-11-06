@@ -12,7 +12,7 @@ As a generic guidelines for the repository contents:
 * All source code repositories should contain a README.md
 * All source repositories should contain the file license.txt with the text of the selected license
 
-As a generic recommendation for managing code, the developers should use at least master and development branches 
+As a generic recommendation for managing code, the developers should use at least `master` and `development` branches 
 described in gitflow workflow (from www.attassian.com).
 
 ![](images/architecture/gitflow.png)
