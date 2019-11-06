@@ -12,5 +12,3 @@ There are discussion channels for each role:
 * [Q-Rapids Knowledge team](https://github.com/orgs/q-rapids/teams/q-rapids-knowledge)
 * [Q-Rapids Developers team](https://github.com/orgs/q-rapids/teams/q-rapids-development)
 * [Q-Rapids Configuration team](https://github.com/orgs/q-rapids/teams/q-rapids-configuration) for System administrors.
-
-If you are interested on being part of these channels, send a message to llopez.`at`.essi.upc.edu to be added as a community member.
