@@ -1,3 +1,4 @@
+[[SDM Ontology]] > **Quality Assessment**
 |Term | Description | Examples |
 | ---- | ----------- | -------- | 
 | Aggregation | An Aggregation is used to aggregate values of other measures | |
