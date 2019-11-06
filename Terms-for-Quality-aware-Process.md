@@ -6,7 +6,7 @@
 | Epic | Highest level expression of a customer or business need |
 | Feature | functional or non-functional distinguishing characteristic of a system, usually an enhancement to an existing system. |
 | Feature Team | long lived cross functional team that completes many end to end customer features, one by one |
-| Process @ a set of interrelated or interacting activities which transforms inputs into outputs |
+| Process | a set of interrelated or interacting activities which transforms inputs into outputs |
 | Product Manager | person who is responsible for defining the features of the system at program level |
 | Product Owner | is responsible for determining and prioritizing user requirements, managing the product backlog. |
 | Project Portfolio | collection of projects that addresses the strategic objectives of the organization  | 
