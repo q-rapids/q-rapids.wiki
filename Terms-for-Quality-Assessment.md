@@ -1,4 +1,4 @@
-[[SDM Ontology]] > **Quality Assessment**
+[[SDM Ontology]] > **Quality Assessment** package
 
 |Term | Description | Examples |
 | ---- | ----------- | -------- | 
