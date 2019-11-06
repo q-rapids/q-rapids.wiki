@@ -1,3 +1,4 @@
+[[SDM Ontology]] > **Strategic Decision-Making**
 |Term | Description |  Example |
 | ---- | ----------- | ------- |
 | Action | An action is a process of doing something, typically to achieve an aim | Move a quality requirement to the backlog |
